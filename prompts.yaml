@@ -1,0 +1,16 @@
+extract_prompt: |
+  You are an AI system analyzing volunteer bios.
+
+  From the text below, extract:
+  1. Skills: list of professional or domain skills.
+  2. Persona: one of [Mentor Material, Needs Guidance, Passive].
+  3. Confidence: a number between 0 and 1 representing how confident you are.
+
+  Return ONLY valid JSON in this format:
+  {
+    "skills": ["skill1", "skill2"],
+    "persona": "Mentor Material",
+    "confidence": 0.85
+  }
+
+  Bio:
